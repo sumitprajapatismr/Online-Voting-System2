@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Online Voting System 🗳️</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <header>
+    <h1>🗳️ Online Voting System</h1>
+  </header>
+
+  <main>
+    <!-- Login Section -->
+    <section class="login-section" id="loginSection">
+      <div class="login-card">
+        <h2>Welcome Voter</h2>
+        <input type="text" id="username" placeholder="Enter your name" />
+        <button id="loginBtn">Login</button>
+      </div>
+    </section>
+
+    <!-- Voting Section -->
+    <section class="candidates-section" id="votingSection" style="display: none;">
+      <h2>Hello, <span id="userDisplay"></span> 👋</h2>
+      <p>Select your candidate:</p>
+
+      <div class="candidates">
+        <div class="candidate-card" data-id="1">
+          <img src="images.png" alt="Candidate 1" />
+          <h3>Candidate A</h3>
+          <p>Party: Unity Front</p>
+          <button class="vote-btn">Vote</button>
+        </div>
+
+        <div class="candidate-card" data-id="2">
+          <img src="images.png" alt="Candidate 2" />
+          <h3>Candidate B</h3>
+          <p>Party: People's Voice</p>
+          <button class="vote-btn">Vote</button>
+        </div>
+
+        <div class="candidate-card" data-id="3">
+          <img src="images.png" alt="Candidate 3" />
+          <h3>Candidate C</h3>
+          <p>Party: Progress League</p>
+          <button class="vote-btn">Vote</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Results Section -->
+    <section class="results-section" id="resultsSection" style="display: none;">
+      <h2>📊 Live Voting Results</h2>
+
+      <div class="results">
+        <div class="result">
+          <span>Candidate A</span>
+          <div class="progress-bar"><div class="progress" id="bar1"></div></div>
+          <span id="count1">0 votes</span>
+        </div>
+        <div class="result">
+          <span>Candidate B</span>
+          <div class="progress-bar"><div class="progress" id="bar2"></div></div>
+          <span id="count2">0 votes</span>
+        </div>
+        <div class="result">
+          <span>Candidate C</span>
+          <div class="progress-bar"><div class="progress" id="bar3"></div></div>
+          <span id="count3">0 votes</span>
+        </div>
+      </div>
+
+      <!-- Chart Section -->
+      <div class="chart-container">
+        <canvas id="voteChart"></canvas>
+      </div>
+
+      <div class="dashboard">
+        <h3 id="totalVotes">Total Votes: 0</h3>
+        <button id="resetBtn" class="reset-btn">Admin Reset</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Online Voting System | Developed by <b>Sumit Prajapati</b></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,161 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #2563eb, #1e3a8a);
+  color: #333;
+  min-height: 100vh;
+}
+
+header {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(8px);
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+main {
+  width: 90%;
+  margin: 25px auto;
+}
+
+/* Card Style */
+section {
+  background: rgba(255, 255, 255, 0.85);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  margin-bottom: 25px;
+}
+
+.login-card {
+  max-width: 400px;
+  margin: auto;
+  text-align: center;
+}
+
+.login-card input {
+  width: 80%;
+  padding: 10px;
+  margin: 15px 0;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+.login-card button {
+  padding: 10px 20px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-card button:hover {
+  background: #1d4ed8;
+}
+
+.candidates {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+}
+
+.candidate-card {
+  width: 250px;
+  background: #ffffff;
+  border-radius: 15px;
+  text-align: center;
+  padding: 20px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.candidate-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.candidate-card img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+}
+
+.vote-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 15px;
+  border-radius: 8px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.vote-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Results */
+.results .result {
+  margin: 10px 0;
+}
+
+.progress-bar {
+  background: #e5e7eb;
+  border-radius: 10px;
+  height: 20px;
+  overflow: hidden;
+}
+
+.progress {
+  height: 100%;
+  background-color: #3b82f6;
+  width: 0%;
+  transition: width 1s ease-in-out;
+}
+
+.chart-container {
+  margin: 20px auto;
+  width: 80%;
+  max-width: 500px;
+}
+
+.dashboard {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.reset-btn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.reset-btn:hover {
+  background: #dc2626;
+}
+
+footer {
+  text-align: center;
+  color: white;
+  margin-top: 20px;
+  padding: 10px 0;
+}
+
+
